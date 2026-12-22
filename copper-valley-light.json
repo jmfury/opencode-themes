@@ -11,24 +11,27 @@
       "base": "#3a2e25",
       "muted": "#6a5d51",
       "faint": "#6a5d51",
-      "selection": "#1d1816",
+      "selection": "#3a2e25",
       "action": {
         "primary": {
-          "base": "#8a4424",
-          "$hovered": "#c3734f",
-          "$focused": "#c3734f",
+          "base": "#3a2e25",
+          "$hovered": "#3a2e25",
+          "$focused": "#3a2e25",
           "$disabled": "#6a5d51",
-          "$selected": "#1d1816"
+          "$pressed": "#3a2e25",
+          "$selected": "#b85a30"
         },
         "secondary": {
           "base": "#6a5d51",
           "$hovered": "#3a2e25",
           "$disabled": "#6a5d51",
-          "$selected": "#1d1816"
+          "$focused": "#3a2e25",
+          "$pressed": "#3a2e25",
+          "$selected": "#3a2e25"
         },
         "destructive": {
-          "base": "#ad4433",
-          "$hovered": "#b96052",
+          "base": "#1d1816",
+          "$hovered": "#1d1816",
           "$disabled": "#6a5d51"
         }
       },
@@ -57,7 +60,7 @@
     },
     "background": {
       "base": "#f2e8d8",
-      "selection": "#EE7948",
+      "selection": "#e5c9b3",
       "raised": {
         "base": "#f7f0e5",
         "high": "#ede6dc",
@@ -65,18 +68,20 @@
       },
       "action": {
         "primary": {
-          "base": "#b85a30",
-          "$hovered": "#c3734f",
-          "$focused": "#c3734f",
+          "base": "transparent",
+          "$hovered": "#f7f0e5",
+          "$focused": "#e5c9b3",
           "$disabled": "#f7f0e5",
-          "$selected": "#EE7948"
+          "$pressed": "#e5c9b3",
+          "$selected": "transparent"
         },
         "secondary": {
-          "base": "#f7f0e5",
-          "$hovered": "#d8ccba",
-          "$focused": "#d8ccba",
+          "base": "transparent",
+          "$hovered": "#f7f0e5",
+          "$focused": "#f7f0e5",
           "$disabled": "#f7f0e5",
-          "$selected": "#EE7948"
+          "$pressed": "#f7f0e5",
+          "$selected": "transparent"
         },
         "destructive": {
           "base": "#ad4433",
