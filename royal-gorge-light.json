@@ -107,8 +107,8 @@
     },
     "diff": {
       "text": {
-        "added": "#8b9a5a",
-        "removed": "#c25d4e",
+        "added": "#546b2f",
+        "removed": "#a34a3d",
         "context": "#666666",
         "hunkHeader": "#4b6cdb"
       },
@@ -130,14 +130,14 @@
       }
     },
     "syntax": {
-      "comment": "#888888",
-      "keyword": "#4B6CDB",
+      "comment": "#6e6e6e",
+      "keyword": "#4358a8",
       "function": "#2f5fa8",
       "variable": "#2c2c2c",
-      "string": "#6a7f3a",
-      "number": "#8b6b9a",
-      "type": "#4a8a9a",
-      "operator": "#4a8a9a",
+      "string": "#546b2f",
+      "number": "#7a5e85",
+      "type": "#3a7280",
+      "operator": "#3a7280",
       "punctuation": "#666666"
     },
     "markdown": {

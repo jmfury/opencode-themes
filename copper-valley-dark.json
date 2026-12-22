@@ -14,7 +14,7 @@
       "selection": "#e6dbd3",
       "action": {
         "primary": {
-          "base": "#b85a30",
+          "base": "#cf7345",
           "$hovered": "#c3734f",
           "$focused": "#c3734f",
           "$disabled": "#b8aca2"
@@ -108,7 +108,7 @@
     "diff": {
       "text": {
         "added": "#8b9a5a",
-        "removed": "#c25d4e",
+        "removed": "#d47761",
         "context": "#b8aca2",
         "hunkHeader": "#b85a30"
       },
@@ -130,15 +130,15 @@
       }
     },
     "syntax": {
-      "comment": "#b8aca2ff",
-      "keyword": "#b85a30ff",
-      "function": "#c86d45ff",
+      "comment": "#b8aca2",
+      "keyword": "#cf7345",
+      "function": "#c86d45",
       "variable": "#e6dbd3ff",
       "string": "#8b9a5aff",
       "number": "#d8a657ff",
-      "type": "#c4856aff",
-      "operator": "#c4856aff",
-      "punctuation": "#b8aca2ff"
+      "type": "#c4856a",
+      "operator": "#c4856a",
+      "punctuation": "#b8aca2"
     },
     "markdown": {
       "text": "#e6dbd3",
