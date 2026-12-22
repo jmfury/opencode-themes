@@ -11,18 +11,20 @@
       "base": "#3a2e25",
       "muted": "#6a5d51",
       "faint": "#6a5d51",
-      "selection": "#3a2e25",
+      "selection": "#1d1816",
       "action": {
         "primary": {
           "base": "#8a4424",
           "$hovered": "#c3734f",
           "$focused": "#c3734f",
-          "$disabled": "#6a5d51"
+          "$disabled": "#6a5d51",
+          "$selected": "#1d1816"
         },
         "secondary": {
           "base": "#6a5d51",
           "$hovered": "#3a2e25",
-          "$disabled": "#6a5d51"
+          "$disabled": "#6a5d51",
+          "$selected": "#1d1816"
         },
         "destructive": {
           "base": "#ad4433",
@@ -55,7 +57,7 @@
     },
     "background": {
       "base": "#f2e8d8",
-      "selection": "#b85a3040",
+      "selection": "#EE7948",
       "raised": {
         "base": "#f7f0e5",
         "high": "#ede6dc",
@@ -66,13 +68,15 @@
           "base": "#b85a30",
           "$hovered": "#c3734f",
           "$focused": "#c3734f",
-          "$disabled": "#f7f0e5"
+          "$disabled": "#f7f0e5",
+          "$selected": "#EE7948"
         },
         "secondary": {
           "base": "#f7f0e5",
           "$hovered": "#d8ccba",
           "$focused": "#d8ccba",
-          "$disabled": "#f7f0e5"
+          "$disabled": "#f7f0e5",
+          "$selected": "#EE7948"
         },
         "destructive": {
           "base": "#ad4433",
